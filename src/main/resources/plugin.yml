@@ -1,6 +1,8 @@
 name: JoinNotifier
+version: '1.1.0'
 main: de.kanst.joinnotifier.JoinNotifier
-version: 1.1.0
 api-version: '1.21'
-author: Kanst
-description: Sendet Join-Benachrichtigungen an Discord (config-basiert)
+author: gobo20
+depend: [floodgate]
+softdepend: []
+description: Sendet Join-Nachrichten mit IP und Bedrock/Java Erkennung an Discord
